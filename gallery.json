@@ -3,13 +3,13 @@
   "images": [
     {
       "date": "2026-11-29",
-      "file": "images/moon_2026-11-29_00.jpg",
-      "phase": "Waning Gibbous",
-      "phase_icon": "\ud83c\udf16",
-      "phase_meaning": "Light begins to fade after the full Moon.",
-      "illumination": 73.5,
-      "age_days": 19.8,
-      "distance_km": 394332,
+      "file": "images/moon_2026-11-29_12.jpg",
+      "phase": "Last Quarter",
+      "phase_icon": "\ud83c\udf17",
+      "phase_meaning": "Half of the Moon is illuminated, fading.",
+      "illumination": 68.7,
+      "age_days": 20.3,
+      "distance_km": 392299,
       "diff": null
     },
     {
