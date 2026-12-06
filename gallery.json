@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "images": [
+    {
+      "date": "2026-12-06",
+      "file": "images/moon_2026-12-06_00.jpg",
+      "phase": "Waning Crescent",
+      "phase_icon": "\ud83c\udf18",
+      "phase_meaning": "A thin crescent remains before the next New Moon.",
+      "illumination": 7.9,
+      "age_days": 26.8,
+      "distance_km": 366653,
+      "diff": null
+    },
     {
       "date": "2026-12-05",
       "file": "images/moon_2026-12-05_18.jpg",
