@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "images": [
+    {
+      "date": "2026-12-09",
+      "file": "images/moon_2026-12-09_06.jpg",
+      "phase": "New Moon",
+      "phase_icon": "\ud83c\udf11",
+      "phase_meaning": "The Moon is between Earth and Sun, invisible in the sky.",
+      "illumination": 0.4,
+      "age_days": 0.6,
+      "distance_km": 363452,
+      "diff": null
+    },
     {
       "date": "2026-12-08",
       "file": "images/moon_2026-12-08_18.jpg",
