@@ -3,14 +3,18 @@
   "images": [
     {
       "date": "2026-12-10",
-      "file": "images/moon_2026-12-10_00.jpg",
-      "phase": "New Moon",
-      "phase_icon": "\ud83c\udf11",
-      "phase_meaning": "The Moon is between Earth and Sun, invisible in the sky.",
-      "illumination": 1.9,
-      "age_days": 1.3,
-      "distance_km": 364119,
-      "diff": null
+      "file": "images/moon_2026-12-10_18.jpg",
+      "phase": "Waxing Crescent",
+      "phase_icon": "\ud83c\udf12",
+      "phase_meaning": "A thin crescent appears as sunlight slowly returns.",
+      "illumination": 4.7,
+      "age_days": 2.1,
+      "distance_km": 365302,
+      "diff": {
+        "illumination_delta": 4.3,
+        "age_delta": 1.5,
+        "phase_changed": true
+      }
     },
     {
       "date": "2026-12-09",
