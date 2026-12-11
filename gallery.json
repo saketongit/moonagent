@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "images": [
+    {
+      "date": "2026-12-11",
+      "file": "images/moon_2026-12-11_12.jpg",
+      "phase": "Waxing Crescent",
+      "phase_icon": "\ud83c\udf12",
+      "phase_meaning": "A thin crescent appears as sunlight slowly returns.",
+      "illumination": 8.7,
+      "age_days": 2.8,
+      "distance_km": 366970,
+      "diff": null
+    },
     {
       "date": "2026-12-10",
       "file": "images/moon_2026-12-10_18.jpg",
