@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "images": [
+    {
+      "date": "2026-12-17",
+      "file": "images/moon_2026-12-17_00.jpg",
+      "phase": "First Quarter",
+      "phase_icon": "\ud83c\udf13",
+      "phase_meaning": "Half of the Moon is illuminated, growing brighter.",
+      "illumination": 59.8,
+      "age_days": 8.3,
+      "distance_km": 388554,
+      "diff": null
+    },
     {
       "date": "2026-12-16",
       "file": "images/moon_2026-12-16_18.jpg",
