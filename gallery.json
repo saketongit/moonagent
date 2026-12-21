@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "images": [
+    {
+      "date": "2026-12-21",
+      "file": "images/moon_2026-12-21_00.jpg",
+      "phase": "Waxing Gibbous",
+      "phase_icon": "\ud83c\udf14",
+      "phase_meaning": "The Moon is mostly lit, approaching fullness.",
+      "illumination": 93.4,
+      "age_days": 12.3,
+      "distance_km": 402695,
+      "diff": null
+    },
     {
       "date": "2026-12-20",
       "file": "images/moon_2026-12-20_18.jpg",
