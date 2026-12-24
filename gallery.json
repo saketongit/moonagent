@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "images": [
+    {
+      "date": "2026-12-24",
+      "file": "images/moon_2026-12-24_00.jpg",
+      "phase": "Full Moon",
+      "phase_icon": "\ud83c\udf15",
+      "phase_meaning": "The Moon\u2019s face is fully illuminated.",
+      "illumination": 99.7,
+      "age_days": 15.3,
+      "distance_km": 405356,
+      "diff": null
+    },
     {
       "date": "2026-12-23",
       "file": "images/moon_2026-12-23_18.jpg",
