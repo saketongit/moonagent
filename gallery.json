@@ -3,13 +3,13 @@
   "images": [
     {
       "date": "2026-12-26",
-      "file": "images/moon_2026-12-26_00.jpg",
+      "file": "images/moon_2026-12-26_12.jpg",
       "phase": "Waning Gibbous",
       "phase_icon": "\ud83c\udf16",
       "phase_meaning": "Light begins to fade after the full Moon.",
-      "illumination": 92.8,
-      "age_days": 17.3,
-      "distance_km": 402473,
+      "illumination": 89.8,
+      "age_days": 17.8,
+      "distance_km": 401214,
       "diff": null
     },
     {
