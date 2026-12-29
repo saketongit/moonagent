@@ -3,14 +3,18 @@
   "images": [
     {
       "date": "2026-12-29",
-      "file": "images/moon_2026-12-29_12.jpg",
+      "file": "images/moon_2026-12-29_18.jpg",
       "phase": "Last Quarter",
       "phase_icon": "\ud83c\udf17",
       "phase_meaning": "Half of the Moon is illuminated, fading.",
-      "illumination": 64.0,
-      "age_days": 20.8,
-      "distance_km": 390309,
-      "diff": null
+      "illumination": 61.4,
+      "age_days": 21.1,
+      "distance_km": 389223,
+      "diff": {
+        "illumination_delta": -12.4,
+        "age_delta": 1.3,
+        "phase_changed": true
+      }
     },
     {
       "date": "2026-12-28",
