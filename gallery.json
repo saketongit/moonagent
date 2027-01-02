@@ -1,6 +1,17 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "images": [
+    {
+      "date": "2027-01-02",
+      "file": "images/moon_2027-01-02_00.jpg",
+      "phase": "Waning Crescent",
+      "phase_icon": "\ud83c\udf18",
+      "phase_meaning": "A thin crescent remains before the next New Moon.",
+      "illumination": 27.8,
+      "age_days": 24.3,
+      "distance_km": 375016,
+      "diff": null
+    },
     {
       "date": "2027-01-01",
       "file": "images/moon_2027-01-01_18.jpg",
